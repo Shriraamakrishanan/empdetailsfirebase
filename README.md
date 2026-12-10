@@ -30,8 +30,8 @@ Step 7: Save and run the application.
 ```
 /*
 Program to print the DatabaseTable using the firebasedatabase”.
-Developed by: ROUGITH D
-Registeration Number : 212225220087
+Developed by: Shri Raama Krishanan J
+Registeration Number : 212224220100
 */
 ```
 ## activity_main.xml
